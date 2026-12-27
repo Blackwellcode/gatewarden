@@ -1,0 +1,28 @@
+## Interface: 120107
+## Title: Gatewarden
+## Notes: Turns away low-level whispers, stranger invites and duels. Friends, guild and your group get through.
+## Notes-deDE: Weist Flüstern niedriger Stufen, fremde Einladungen und Duelle ab. Freunde, Gilde und deine Gruppe kommen durch.
+## Author: Blackwellcode
+## Version: 2.0.0
+## Category: Chat & Communication
+## Category-deDE: Chat & Kommunikation
+## IconTexture: Interface\AddOns\Gatewarden\Media\icon
+## SavedVariables: GatewardenDB
+## OptionalDeps: SilentBlock, LibStub, CallbackHandler-1.0, LibDataBroker-1.1, LibDBIcon-1.0
+## AddonCompartmentFunc: Gatewarden_OnCompartmentClick
+## AddonCompartmentFuncOnEnter: Gatewarden_OnCompartmentEnter
+## AddonCompartmentFuncOnLeave: Gatewarden_OnCompartmentLeave
+## X-License: MIT
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Locales.lua
+Theme.lua
+Core.lua
+Block.lua
+Kit.lua
+Window.lua
+Launcher.lua

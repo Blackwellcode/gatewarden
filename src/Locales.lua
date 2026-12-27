@@ -1,0 +1,75 @@
+-- Texte. Der englische Satz ist der Schlüssel; fehlt eine Übersetzung, erscheint Englisch.
+local _, ns = ...
+local L = setmetatable({}, { __index = function(_, key) return key end })
+ns.L = L
+
+if GetLocale() ~= "deDE" then return end
+
+L["Unknown"] = "Unbekannt"
+L["SilentBlock is still active. Turn it off in the addon list, this addon replaces it."] = "SilentBlock ist noch aktiv. Schalte es in der Addon-Liste aus, dieses Addon ersetzt es."
+-- Seiten
+L["Whispers"] = "Flüstern"
+L["Invites"] = "Einladungen"
+L["Log"] = "Protokoll"
+L["Players"] = "Spieler"
+L["Low-level strangers cannot reach you."] = "Fremde mit niedriger Stufe erreichen dich nicht."
+L["Declined for you when they come from strangers."] = "Kommen sie von Fremden, werden sie für dich abgelehnt."
+L["Your group and anyone you whispered this session get through."] = "Deine Gruppe und alle, die du in dieser Sitzung anschreibst, kommen durch."
+L["Sound, chat and minimap."] = "Ton, Chat und Minimap."
+L["Everyone turned away since you logged in."] = "Alle Abgewiesenen seit deinem Login."
+L["General"] = "Allgemein"
+-- Flüstern
+L["Hide whispers from low levels"] = "Flüstern niedriger Stufen ausblenden"
+L["Friends, guild and your group get through."] = "Freunde, Gilde und deine Gruppe kommen durch."
+L["Only maximum level gets through"] = "Nur Höchststufe kommt durch"
+L["Lowest level that gets through"] = "Niedrigste Stufe, die durchkommt"
+L["Hide whispers when the level is unknown"] = "Auch bei unbekannter Stufe ausblenden"
+L["The game does not always reveal a sender's level."] = "Das Spiel verrät die Stufe des Absenders nicht immer."
+L["Words that always get through"] = "Wörter, die immer durchkommen"
+L["Separate with commas. Whole words only."] = "Mit Komma trennen. Nur ganze Wörter zählen."
+-- Einladungen
+L["Group invites"] = "Gruppeneinladungen"
+L["Requests to join your group"] = "Anfragen, deiner Gruppe beizutreten"
+L["Suggestions from friends and group members stay."] = "Empfehlungen von Freunden und Gruppenmitgliedern bleiben."
+L["Guild invites"] = "Gildeneinladungen"
+L["Duels and pet battle duels"] = "Duelle und Haustierduelle"
+-- Ausnahmen
+L["Battle.net friends get through"] = "Battle.net-Freunde kommen durch"
+L["Guild members get through"] = "Gildenmitglieder kommen durch"
+L["Character friends get through"] = "Charakterfreunde kommen durch"
+L["Always turn away"] = "Immer abweisen"
+L["Also by right-clicking a name in chat."] = "Geht auch per Rechtsklick auf einen Namen im Chat."
+L["Name or Name-Realm, separated by commas."] = "Name oder Name-Realm, mit Komma getrennt."
+-- Allgemein
+L["Silence every invite sound"] = "Jeden Einladungston stumm schalten"
+L["Off: you only hear invites that get through."] = "Aus: Du hörst nur Einladungen, die durchkommen."
+L["Hide join and leave lines in chat"] = "Beitritts- und Austrittszeilen im Chat ausblenden"
+L["Also difficulty and loot specialization changes."] = "Auch Wechsel von Schwierigkeit und Beutespezialisierung."
+L["Minimap button"] = "Minimap-Symbol"
+-- Protokoll
+L["Whisper"] = "Flüstern"
+L["Whisper, level %d"] = "Flüstern, Stufe %d"
+L["Group invite"] = "Gruppeneinladung"
+L["Request to join"] = "Beitrittsanfrage"
+L["Guild invite"] = "Gildeneinladung"
+L["Duel"] = "Duell"
+L["Pet battle duel"] = "Haustierduell"
+L["Nobody turned away yet"] = "Noch niemand abgewiesen"
+L["Whispers and invites the addon stops appear here until you log out."] = "Gestoppte Nachrichten und Einladungen stehen hier, bis du dich ausloggst."
+L["Clear the log"] = "Protokoll leeren"
+L["Whisper back"] = "Zurückflüstern"
+L["Opens a whisper to this player."] = "Öffnet eine Nachricht an diesen Spieler."
+L["Always let through"] = "Immer durchlassen"
+L["Nothing from this player reaches you, whatever the level."] = "Nichts von diesem Spieler erreicht dich, egal welche Stufe."
+L["Adds this player to your exceptions."] = "Nimmt diesen Spieler in deine Ausnahmen auf."
+-- Fenster, Minimap, Befehle
+L["Close"] = "Schließen"
+L["Reset this page"] = "Seite zurücksetzen"
+L["turned away"] = "abgewiesen"
+L["Turned away this session: %d"] = "In dieser Sitzung abgewiesen: %d"
+L["Last: %s"] = "Zuletzt: %s"
+L["Left click: settings"] = "Linksklick: Einstellungen"
+L["Right click: log"] = "Rechtsklick: Protokoll"
+L["%d texts checked, %d empty."] = "%d Texte geprüft, %d leer."
+L["Open the window"] = "Fenster öffnen"
+L["All settings are in the addon's own window. You can also type %s."] = "Alle Einstellungen stehen im eigenen Fenster des Addons. Du kannst auch %s eingeben."
