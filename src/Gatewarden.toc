@@ -13,6 +13,8 @@
 ## AddonCompartmentFuncOnEnter: Gatewarden_OnCompartmentEnter
 ## AddonCompartmentFuncOnLeave: Gatewarden_OnCompartmentLeave
 ## X-License: MIT
+## X-Curse-Project-ID: 1909167
+## X-Wago-ID: rN4JrxKD
 
 Libs\LibStub\LibStub.lua
 Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
